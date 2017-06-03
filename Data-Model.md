@@ -5,16 +5,21 @@
 	- participant (ref)
 	- text
 	- timestamp
+
 2. company
 * name
+
 3.position
 * company (ref) 
 * [member] (ref)
+
 4. member
 * company (ref)
 * type - 0/1 recruiter / company representative
+
 5. notification
 * data
+
 6. knowledgebase
 * [document]
 	- name
