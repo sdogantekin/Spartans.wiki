@@ -1,4 +1,4 @@
-1. communication
+**1. communication**
 * 2-n participant (ref - member)
 * 1 position (ref)
 * [dialogs]
