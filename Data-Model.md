@@ -9,7 +9,7 @@
 2. company
 * name
 
-3.position
+3. position
 * company (ref) 
 * [member] (ref)
 
