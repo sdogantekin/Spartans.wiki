@@ -9,14 +9,14 @@
 * name
 3.position
 * company (ref) 
-* n member (ref)
-- member
-	company (ref)
-        type - 0/1 recruiter / company representative
-- notification
-	data
-- knowledgebase
-	[document]
-		name
-		desc
-		s3 link
+* [member] (ref)
+4. member
+* company (ref)
+* type - 0/1 recruiter / company representative
+5. notification
+* data
+6. knowledgebase
+* [document]
+	- name
+	- desc
+	- s3 link
