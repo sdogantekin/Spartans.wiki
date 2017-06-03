@@ -8,6 +8,7 @@
 
 **2. company**
 * name
+* [tag]
 
 **3. position**
 * company (ref) 
