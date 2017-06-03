@@ -12,10 +12,14 @@
 **3. position**
 * company (ref) 
 * [member] (ref)
+* description
+* [tag]
 
 **4. member**
 * company (ref)
 * type - 0/1 recruiter / company representative
+* name
+* [tag]
 
 **5. notification**
 * data
@@ -25,3 +29,4 @@
 	- name
 	- desc
 	- s3 link
+        - [tag]
