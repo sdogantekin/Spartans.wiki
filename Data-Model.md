@@ -24,6 +24,7 @@
 
 **5. notification**
 * data
+* [tag]
 
 **6. knowledgebase**
 * [document]
