@@ -101,18 +101,15 @@ https://jsonresume.org/schema/  adresindeki schemayı ve LinkedIn ile entegre ed
   "skills": [
     {
       "name": "Software Development",
-      "level": "",
-      "keywords": []
+      "level": ""
     },
     {
       "name": "Software Project Management",
-      "level": "",
-      "keywords": []
+      "level": ""
     },
     {
       "name": "Web Applications",
-      "level": "",
-      "keywords": []
+      "level": ""
     }
   ],
   "languages": [
