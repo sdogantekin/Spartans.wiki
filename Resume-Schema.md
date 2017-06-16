@@ -1,5 +1,6 @@
 Bir resume'nin tam olarak nasıl olması gerektiğine ilişkin JSON örneği:
 
+```json
 {
   "basics": {
     "name": "John Doe",
@@ -195,3 +196,4 @@ Bir resume'nin tam olarak nasıl olması gerektiğine ilişkin JSON örneği:
     "reference": "Reference..."
   }]
 }
+```
