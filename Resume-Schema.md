@@ -1,4 +1,5 @@
-Bir resume'nin tam olarak nasıl olması gerektiğine ilişkin JSON örneği:
+Bir resume'nin tam olarak nasıl olması gerektiğine ilişkin JSON örneğini ekliyorum.
+https://jsonresume.org/schema/  adresindeki schemayı ve LinkedIn ile entegre edildiğinde gelebilecek verileri düşünerek geniş olarak planladım. Bazı veriler zamanla içeriye alınacak ancak yapıyı önceden oluşturmak için tümüne örnek verdim.
 
 ```json
 {
