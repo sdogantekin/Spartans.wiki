@@ -4,7 +4,10 @@
   "basics": {
     "type": "Developer",
     "title": "Senior Developer & Architect",
-    "expectedDeadline": "2015-07-01",
+    "postDuration": {
+       "start": "2015-07-01",
+       "end": 
+    },
     "salary": {
       "min": "100",
       "max": "200",
@@ -47,7 +50,7 @@
       "name": "dynamic person who wwewe......." 
     }      
   ],
-  "competences": [
+  "qualifications": [
     { 
       "name": "Years of experience matter less than demonstrable ability and passion"
     }, 
@@ -55,7 +58,7 @@
       "name": "Great references is a must." 
     }      
   ],
-  "expectedSkills": [
+  "skills": [
     {
       "name": "Software Development",
       "level": "Senior"    
