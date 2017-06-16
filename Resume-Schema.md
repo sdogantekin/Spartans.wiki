@@ -4,13 +4,15 @@ https://jsonresume.org/schema/  adresindeki schemayı ve LinkedIn ile entegre ed
 ```json
 {
   "basics": {
-    "name": "John Doe",
+    "name": "John",
+    "surname": "Doe",
     "label": "Programmer",
     "picture": "",
     "email": "john@gmail.com",
     "phone": "(912) 555-4321",
     "website": "http://johndoe.com",
     "summary": "A summary of John Doe...",
+    "birthDate": "01/01/1999",
     "location": {
       "address": "2712 Broadway St",
       "postalCode": "CA 94115",
@@ -22,6 +24,12 @@ https://jsonresume.org/schema/  adresindeki schemayı ve LinkedIn ile entegre ed
       "network": "Twitter",
       "username": "john",
       "url": "http://twitter.com/john"
+    }],
+    "salaries": [{
+      "min": "100",
+      "max": "200",
+      "currencyCode": "TRY",
+      "date": "2015-01-01"
     }]
   },
   "work": [
@@ -30,8 +38,7 @@ https://jsonresume.org/schema/  adresindeki schemayı ve LinkedIn ile entegre ed
       "position": "Co Founder, CTO",
       "website": "",
       "startDate": "2015-03-01",
-      "summary": "Solving and relieving the biggest pain in the ass of online commerce companies",
-      "highlights": []
+      "summary": "Solving and relieving the biggest pain in the ass of online commerce companies"
     },
     {
       "company": "eteration",
@@ -39,7 +46,6 @@ https://jsonresume.org/schema/  adresindeki schemayı ve LinkedIn ile entegre ed
       "website": "",
       "startDate": "2014-01-01",
       "summary": "",
-      "highlights": [],
       "endDate": "2015-02-01"
     },
     {
@@ -47,8 +53,7 @@ https://jsonresume.org/schema/  adresindeki schemayı ve LinkedIn ile entegre ed
       "position": "Consultant",
       "website": "",
       "startDate": "2013-07-01",
-      "summary": "Business analysis and product development\nBlockchain design, smart contract development (solidity), \nenterprise architecture design",
-      "highlights": []
+      "summary": "Business analysis and product development\nBlockchain design, smart contract development (solidity), \nenterprise architecture design"
     },
     {
       "company": "Central Securities Depository",
@@ -56,7 +61,6 @@ https://jsonresume.org/schema/  adresindeki schemayı ve LinkedIn ile entegre ed
       "website": "",
       "startDate": "2003-08-01",
       "summary": "managing  of all  software related projects",
-      "highlights": [],
       "endDate": "2013-01-01"
     },
     {
@@ -65,7 +69,6 @@ https://jsonresume.org/schema/  adresindeki schemayı ve LinkedIn ile entegre ed
       "website": "",
       "startDate": "2000-06-01",
       "summary": "Workflow analysis and make an advise report for increasing efficiency, eliminating some risk points \nor reducing risk degrees in Credit Card workflow, POS workflow, Disbank Management Information System,\nBudget Information System and Profit Management System",
-      "highlights": [],
       "endDate": "2003-06-01"
     },
     {
@@ -74,7 +77,6 @@ https://jsonresume.org/schema/  adresindeki schemayı ve LinkedIn ile entegre ed
       "website": "",
       "startDate": "1997-07-01",
       "summary": "Participated in financial analysis project that is used for financial statement analysis of  a firm",
-      "highlights": [],
       "endDate": "1998-09-01"
     }
   ],
